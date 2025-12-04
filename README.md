@@ -20,3 +20,6 @@ curl.exe -X POST http://localhost:8080/post
 
 # И снова GET — должен быть counter = 1
 curl.exe http://localhost:8080/get
+
+для работы с json
+ go get github.com/labstack/echo/v4  
